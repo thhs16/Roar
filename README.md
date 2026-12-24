@@ -265,7 +265,8 @@ No license has been specified for this repository yet. Please contact the reposi
 
 ## Author
 
-**Roar Development Project**
+**Miss Thae Htape Htar San**
+**Computer Engineering Undergraduate Student, King Mongkut's University of Technology Thonburi (KMUTT)**
 
 GitHub: [@thhs16](https://github.com/thhs16)
 
