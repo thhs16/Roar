@@ -65,8 +65,15 @@ The platform brings essential consultation-related features together in one plac
 ---
 
 
+## Application Workflows
 
+Roar provides separate workflows for learners and administrators to support consultation booking and platform management.
 
+### 1. User Workflow
+
+The user workflow illustrates how learners browse consultants, explore their profiles, select consultation services, submit booking details, attend consultations, and provide feedback.
+
+```mermaid
 flowchart TD
     A([Start]) --> B[Browse Consultants]
     B --> C[Explore Consultant Profiles]
@@ -78,7 +85,13 @@ flowchart TD
 
     style A fill:#d1fae5,stroke:#059669,color:#065f46
     style H fill:#d1fae5,stroke:#059669,color:#065f46
+```
 
+### 2. Admin Workflow
+
+The admin workflow illustrates how administrators log in, access the admin dashboard, and manage bookings, feedback, users, and consultants.
+
+```mermaid
 flowchart TD
     A([Start]) --> B[Admin Login]
     B --> C[Access Admin Dashboard]
@@ -97,6 +110,7 @@ flowchart TD
 
     style A fill:#dbeafe,stroke:#2563eb,color:#1e40af
     style I fill:#dbeafe,stroke:#2563eb,color:#1e40af
+```
 
 ## Project Structure
 
