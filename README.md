@@ -64,6 +64,36 @@ The platform brings essential consultation-related features together in one plac
 
 ---
 
+
+## Application Workflow
+
+Roar provides a structured journey for learners seeking English-speaking consultation services.
+
+The typical learner journey consists of the following steps:
+
+1. **Discover Consultants** – Browse available English-speaking consultants and consultation services.
+2. **Explore Profiles** – Review consultant profiles, service descriptions, and available options.
+3. **Book a Consultation** – Select a suitable consultation service and submit the required booking information.
+4. **Attend Consultation** – Participate in the scheduled consultation session.
+5. **Submit Feedback** – Share ratings and comments based on the consultation experience.
+
+### User Journey Diagram
+
+```mermaid
+flowchart TD
+    A([Start]) --> B[Browse Consultants]
+    B --> C[Explore Consultant Profiles]
+    C --> D[Select Consultation Service]
+    D --> E[Submit Booking Details]
+    E --> F[Attend Consultation]
+    F --> G[Submit Rating and Feedback]
+    G --> H([End])
+
+    style A fill:#d1fae5,stroke:#059669,color:#065f46
+    style H fill:#d1fae5,stroke:#059669,color:#065f46
+</mermaid>
+```
+
 ## Project Structure
 
 ```text
