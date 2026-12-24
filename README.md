@@ -67,46 +67,36 @@ The platform brings essential consultation-related features together in one plac
 
 
 
-### Application Workflow
-
-```mermaid
-flowchart LR
-
-    subgraph USER["User Workflow"]
-        direction TB
-        A([Start]) --> B[Browse Consultants]
-        B --> C[Explore Consultant Profiles]
-        C --> D[Select Consultation Service]
-        D --> E[Submit Booking Details]
-        E --> F[Attend Consultation]
-        F --> G[Submit Rating and Feedback]
-        G --> H([End])
-    end
-
-    subgraph ADMIN["Admin Workflow"]
-        direction TB
-        I([Start]) --> J[Admin Login]
-        J --> K[Access Admin Dashboard]
-        K --> L[Manage Feedback]
-        K --> M[Manage Users]
-        K --> N[Manage Consultants]
-        K --> O[Manage Bookings]
-
-        L --> P[Admin Logout]
-        M --> P
-        N --> P
-        O --> P
-        P --> Q([End])
-    end
-
-    style USER fill:none,stroke:none
-    style ADMIN fill:none,stroke:none
+flowchart TD
+    A([Start]) --> B[Browse Consultants]
+    B --> C[Explore Consultant Profiles]
+    C --> D[Select Consultation Service]
+    D --> E[Submit Booking Details]
+    E --> F[Attend Consultation]
+    F --> G[Submit Rating and Feedback]
+    G --> H([End])
 
     style A fill:#d1fae5,stroke:#059669,color:#065f46
     style H fill:#d1fae5,stroke:#059669,color:#065f46
+
+flowchart TD
+    A([Start]) --> B[Admin Login]
+    B --> C[Access Admin Dashboard]
+
+    C --> D[Manage Bookings]
+    C --> E[Manage Feedback]
+    C --> F[Manage Users]
+    C --> G[Manage Consultants]
+
+    D --> H[Admin Logout]
+    E --> H
+    F --> H
+    G --> H
+
+    H --> I([End])
+
+    style A fill:#dbeafe,stroke:#2563eb,color:#1e40af
     style I fill:#dbeafe,stroke:#2563eb,color:#1e40af
-    style Q fill:#dbeafe,stroke:#2563eb,color:#1e40af
-```
 
 ## Project Structure
 
