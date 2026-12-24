@@ -65,14 +65,13 @@ The platform brings essential consultation-related features together in one plac
 ---
 
 
+
 ### Application Workflow
 
-The following diagram illustrates how learners interact with the platform and how administrators manage consultation-related activities.
-
 ```mermaid
-flowchart LR
+flowchart TB
 
-    subgraph USER["User Workflow"]
+    subgraph USER["Learner Workflow"]
         direction TB
         A([Start]) --> B[Browse Consultants]
         B --> C[Explore Consultant Profiles]
@@ -98,16 +97,14 @@ flowchart LR
         P --> Q([End])
     end
 
-    E -.->|Booking information| N
-    G -.->|Feedback submission| O
+    E -.->|Booking Information| N
+    G -.->|Feedback Submission| O
 
     style A fill:#d1fae5,stroke:#059669,color:#065f46
     style H fill:#d1fae5,stroke:#059669,color:#065f46
     style I fill:#dbeafe,stroke:#2563eb,color:#1e40af
     style Q fill:#dbeafe,stroke:#2563eb,color:#1e40af
 ```
-
-
 
 ## Project Structure
 
