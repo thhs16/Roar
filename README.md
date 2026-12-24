@@ -66,6 +66,7 @@ The platform brings essential consultation-related features together in one plac
 
 
 
+
 ### Application Workflow
 
 ```mermaid
@@ -86,10 +87,11 @@ flowchart LR
         direction TB
         I([Start]) --> J[Admin Login]
         J --> K[Access Admin Dashboard]
-        K --> L[Manage Users]
-        K --> M[Manage Consultants]
-        K --> N[Manage Bookings]
-        K --> O[Manage Feedback]
+        K --> L[Manage Feedback]
+        K --> M[Manage Users]
+        K --> N[Manage Consultants]
+        K --> O[Manage Bookings]
+
         L --> P[Admin Logout]
         M --> P
         N --> P
