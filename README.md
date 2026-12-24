@@ -65,11 +65,10 @@ The platform brings essential consultation-related features together in one plac
 ---
 
 
-
 ### Application Workflow
 
 ```mermaid
-flowchart TB
+flowchart LR
 
     subgraph USER["Learner Workflow"]
         direction TB
@@ -99,6 +98,9 @@ flowchart TB
 
     E -.->|Booking Information| N
     G -.->|Feedback Submission| O
+
+    style USER fill:#ffffff,stroke:#94a3b8,color:#1e293b
+    style ADMIN fill:#ffffff,stroke:#94a3b8,color:#1e293b
 
     style A fill:#d1fae5,stroke:#059669,color:#065f46
     style H fill:#d1fae5,stroke:#059669,color:#065f46
